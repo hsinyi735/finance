@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>项目排期总览</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="schedule-page">
+  <main class="schedule-shell">
+    <section class="schedule-hero schedule-hero--interactive">
+      <div class="schedule-hero__copy">
+        <a class="schedule-backlink" href="./page.html">返回时间线</a>
+        <p class="schedule-hero__eyebrow">Project Schedule</p>
+        <h1>项目排期总览</h1>
+        <p class="schedule-hero__summary">总周期按 8 周排布。现在的排期把脱敏工具的测试与迭代放到知识库模块完成之后，并且会按日期自动把当前进度移动到对应周和对应日。</p>
+      </div>
+      <div class="schedule-hero__stats">
+        <div class="schedule-stat-card">
+          <span>总周期</span>
+          <strong>8 周</strong>
+          <p>约 2 个月</p>
+        </div>
+        <div class="schedule-stat-card schedule-stat-card--accent">
+          <span>当前定位</span>
+          <strong id="schedule-current-readout">Week 5 · Day 31</strong>
+          <p>明天起从政策源接入开始自动推进</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule-controls" aria-label="schedule controls">
+      <div class="schedule-controls__copy">
+        <p>Progress Controls</p>
+        <span>黄色圆点只跟着当前周和当前日走。打开编辑模式后，可以直接点卡片，把它标记成已完成。</span>
+      </div>
+      <div class="schedule-controls__actions">
+        <button class="schedule-control-button" type="button" id="schedule-edit-toggle" aria-pressed="false">编辑模式</button>
+        <button class="schedule-control-button schedule-control-button--ghost" type="button" id="schedule-reset">清除手动标记</button>
+      </div>
+    </section>
+
+    <section class="schedule-section">
+      <div class="schedule-section__heading">
+        <p>Month 1 Schedule</p>
+        <h2>第一个月</h2>
+      </div>
+      <div class="week-overview-grid" id="month1-overview"></div>
+    </section>
+
+    <section class="schedule-section">
+      <div class="schedule-section__heading">
+        <p>Month 2 Schedule</p>
+        <h2>第二个月</h2>
+      </div>
+      <div class="week-overview-grid" id="month2-overview"></div>
+    </section>
+
+    <section class="schedule-section schedule-section--daily">
+      <div class="schedule-section__heading">
+        <p>Daily Schedule</p>
+        <h2>每日拆分</h2>
+      </div>
+      <div class="daily-week-stack" id="daily-schedule"></div>
+    </section>
+  </main>
+
+  <script src="./schedule.js"></script>
+</body>
+</html>

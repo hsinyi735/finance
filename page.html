@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>财务知识库时间表</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="timeline-page">
+  <main class="timeline-shell">
+    <section class="timeline-overview">
+      <a class="overview-card" href="#div1">
+        <img class="overview-card__image" src="https://framerusercontent.com/images/N2JlzHaTCHptm0Y4XjsFETuTkyE.svg?width=256&height=256" alt="脱敏工具">
+        <div class="overview-card__content">
+          <div class="overview-card__badge overview-card__badge--complete">已完成</div>
+          <h2>脱敏工具</h2>
+          <span>Read more</span>
+        </div>
+      </a>
+      <a class="overview-card" href="#div2">
+        <img class="overview-card__image" src="https://framerusercontent.com/images/M9jdLDqd7Yh0Ivj8kWtSNGMdtFs.svg?width=256&height=256" alt="知识库搭建">
+        <div class="overview-card__content">
+          <div class="overview-card__badge overview-card__badge--progress">进行中</div>
+          <h2>知识库搭建</h2>
+          <span>Read more</span>
+        </div>
+      </a>
+      <a class="overview-card" href="#div3">
+        <img class="overview-card__image" src="https://framerusercontent.com/images/Tu1zkY0TUi9vVy7FVpf0EE9Y.svg?width=256&height=256" alt="测试">
+        <div class="overview-card__content">
+          <div class="overview-card__badge overview-card__badge--todo">待开始</div>
+          <h2>测试</h2>
+          <span>Read more</span>
+        </div>
+      </a>
+      <a class="overview-card" href="#div4">
+        <img class="overview-card__image" src="https://framerusercontent.com/images/g8vBFEvkSKQG2KUqxRkbQY1QnA8.svg?width=256&height=256" alt="迭代与交接">
+        <div class="overview-card__content">
+          <div class="overview-card__badge overview-card__badge--todo">待开始</div>
+          <h2>迭代与交接</h2>
+          <span>Read more</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="timeline-flow" id="timeline-flow">
+      <div class="timeline-rail" aria-hidden="true">
+        <div class="timeline-rail__line"></div>
+        <div class="timeline-rail__progress" id="timeline-progress"></div>
+        <div class="timeline-rail__orb" id="timeline-orb"></div>
+        <span class="timeline-rail__dot" data-dot></span>
+        <span class="timeline-rail__dot" data-dot></span>
+        <span class="timeline-rail__dot" data-dot></span>
+        <span class="timeline-rail__dot" data-dot></span>
+      </div>
+
+      <section class="timeline-row" id="div1" data-row>
+        <article class="timeline-label" data-label>
+          <span>01</span>
+          <h2>脱敏工具模块</h2>
+          <p class="timeline-label__status">80% 已完成</p>
+          <p class="timeline-label__estimate">预计 12.5-18.5天</p>
+        </article>
+        <div class="timeline-stage" data-stage>
+          <div class="stage-card stage-card--done" data-flyout-key="p1-data-identification" tabindex="0">
+            <p>数据识别</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 2小时</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--done" data-flyout-key="p1-rule-management" tabindex="0">
+            <p>规则管理</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 2小时</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--done" data-flyout-key="p1-process-building" tabindex="0">
+            <p>流程搭建</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 3天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--done" data-flyout-key="p1-testing-validation" tabindex="0">
+            <p>测试验证</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 1天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--done" data-flyout-key="p1-optimization-iteration" tabindex="0">
+            <p>优化迭代</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 4-7天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--todo" data-flyout-key="p1-deployment-handoff" tabindex="0">
+            <p>部署交付</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 4-7天</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline-row" id="div2" data-row>
+        <article class="timeline-label" data-label>
+          <span>02</span>
+          <h2>财务知识库模块</h2>
+          <p class="timeline-label__status">50% 已完成</p>
+          <p class="timeline-label__estimate">预计 20-23天</p>
+        </article>
+        <div class="timeline-stage" data-stage>
+          <div class="stage-card stage-card--done" data-flyout-key="p2-solution-research" tabindex="0">
+            <p>方案调研</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 4天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--done" data-flyout-key="p2-solution-comparison" tabindex="0">
+            <p>方案对比</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">已完成</span>
+              <span class="stage-card__estimate">预计 1天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--progress" data-flyout-key="p2-process-design" tabindex="0">
+            <p>流程设计</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">进行中</span>
+              <span class="stage-card__estimate">预计 3天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--progress" data-flyout-key="p2-process-building" tabindex="0">
+            <p>流程搭建</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">进行中</span>
+              <span class="stage-card__estimate">预计 6天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--todo" data-flyout-key="p2-process-testing" tabindex="0">
+            <p>流程测试</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 2天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--todo" data-flyout-key="p2-finalization" tabindex="0">
+            <p>最终定稿</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 4-7天</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline-row" id="div3" data-row>
+        <article class="timeline-label" data-label>
+          <span>03</span>
+          <h2>真实数据测试模块</h2>
+          <p class="timeline-label__status">待完成</p>
+          <p class="timeline-label__estimate">预计 4-5天</p>
+        </article>
+        <div class="timeline-stage" data-stage>
+          <div class="stage-card stage-card--todo" data-flyout-key="p3-real-testing" tabindex="0">
+            <p>真实测试</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 1天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--todo" data-flyout-key="p3-troubleshooting" tabindex="0">
+            <p>问题排查</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 3-4天</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline-row" id="div4" data-row>
+        <article class="timeline-label" data-label>
+          <span>04</span>
+          <h2>财务部门验收模块</h2>
+          <p class="timeline-label__status">待完成</p>
+          <p class="timeline-label__estimate">预计 7-10天</p>
+        </article>
+        <div class="timeline-stage" data-stage>
+          <div class="stage-card stage-card--todo" data-flyout-key="p4-department-testing" tabindex="0">
+            <p>部门测试</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 3-4天</span>
+            </div>
+          </div>
+          <div class="stage-card stage-card--todo" data-flyout-key="p4-final-iteration" tabindex="0">
+            <p>最终迭代</p>
+            <div class="stage-card__meta">
+              <span class="stage-card__status">待完成</span>
+              <span class="stage-card__estimate">预计 4-6天</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="timeline-schedule-teaser">
+      <div class="timeline-schedule-teaser__copy">
+        <p>Project Calendar</p>
+        <h2>查看完整排期</h2>
+        <span>把 8 周总安排和 Day 1 到 Day 56 的每日节奏拆成单独页面，阅读会更轻松。</span>
+      </div>
+      <a class="timeline-schedule-teaser__link" href="./schedule.html">打开日程页</a>
+    </section>
+  </main>
+
+  <script src="./timeline.js"></script>
+</body>
+</html>
+

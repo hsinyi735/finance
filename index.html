@@ -1,0 +1,240 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>财务知识库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="page-shell">
+  <main class="home-main">
+    <section class="hero-row">
+      <h1 class="hero-title">财务知识库</h1>
+      <a class="hero-link" href="./page.html">时间表</a>
+    </section>
+
+    <section class="surface surface--problem">
+      <div class="section-title section-title--center">
+        <h2>问题</h2>
+      </div>
+      <div class="body-copy body-copy--center body-copy--wide">
+        <p>财务部门的数据分布在多个系统中。在实际使用过程，用户需要在不同来源之间频繁切换以查找与核对信息，整体流程依赖手动操作，效率较低且易产生信息不一致问题。</p>
+        <p><strong>当前财务数据缺乏统一的检索与问答系统，导致信息获取效率低且难以保证结果一致性。</strong></p>
+      </div>
+      <div class="goal-panel">
+        <p class="goal-panel__eyebrow">目标</p>
+        <p class="goal-panel__text">通过统一知识库，将分散财务数据转为可安全检索与分析的结构化信息。</p>
+      </div>
+    </section>
+
+    <section class="section-stack">
+      <div class="section-title section-title--right">
+        <h2>研究</h2>
+      </div>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>工具对比分析</h3>
+          <p>本阶段主要评估财务知识库工具与方案，确定实现路径。</p>
+        </div>
+        <div class="research-grid">
+          <article class="tool-card">
+            <div class="tool-card__image tool-card__image--large">
+              <img src="https://framerusercontent.com/images/hnTQukQ6oVAqfRbKcgJslpWiFI.png?width=1200&height=900" alt="NotebookLM">
+            </div>
+            <div class="tool-card__copy">
+              <h4>NotebookLM</h4>
+              <p>优点：文档理解与总结能力较强</p>
+              <p>局限：可控性低，难以系统集成</p>
+            </div>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card__image tool-card__image--square">
+              <img src="https://framerusercontent.com/images/0jlXlbr8t9QlAEMr4bEodkTjD4.png?width=300&height=300" alt="Codex">
+            </div>
+            <div class="tool-card__copy">
+              <h4>Codex</h4>
+              <p>优点：代码与逻辑能力强</p>
+              <p>局限：无法支撑完整知识库架构</p>
+            </div>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card__image tool-card__image--square">
+              <img src="https://framerusercontent.com/images/MNoWtHZDg9xPp4YQ3MBeczYIwy4.png?width=400&height=400" alt="Dify">
+            </div>
+            <div class="tool-card__copy">
+              <h4>Dify</h4>
+              <p>优点：智能问答一体化</p>
+              <p>局限：搭建成本较高</p>
+            </div>
+          </article>
+          <article class="tool-card">
+            <div class="tool-card__image tool-card__image--square">
+              <img src="https://framerusercontent.com/images/Gi7oDxQRQiWeUbI3G0xhiiZG4.png?width=512&height=512" alt="AnythingLLM">
+            </div>
+            <div class="tool-card__copy">
+              <h4>AnythingLLM</h4>
+              <p>优点：本地部署，隐私强，上手快</p>
+              <p>局限：工作流能力弱，扩展性有限</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="surface surface--compact">
+        <div class="section-subtitle">
+          <h3>关键洞察与创意构思</h3>
+        </div>
+        <div class="body-copy body-copy--center body-copy--narrow">
+          <p>知识库系统的关键不在于单一问答能力。</p>
+          <p>在于是否能够支持<strong>检索 + 推理 + 流程控制的整体协同架构</strong>。</p>
+        </div>
+      </section>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>问题分析与设计思路</h3>
+        </div>
+        <div class="wide-figure">
+          <img src="https://framerusercontent.com/images/9tOla2tnj6xC9qT2vB4US8XnmQ.png?width=1600&height=980" alt="问题分析与设计思路">
+        </div>
+      </section>
+    </section>
+
+    <section class="section-stack">
+      <div class="section-title section-title--right">
+        <h2>方案设计</h2>
+      </div>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>数据脱敏</h3>
+          <p>考虑到财务数据的敏感性，系统在数据进入知识库前先使用脱敏工具进行处理。</p>
+        </div>
+        <div class="anonymization-grid">
+          <article class="feature-card feature-card--image-first">
+            <div class="feature-card__art feature-card__art--tall feature-card__art--contain">
+              <img src="https://framerusercontent.com/images/Ys3cjcqIDd1lChNKXS9ZSDPQtSE.png?width=412&height=830" alt="脱敏流程预检查界面">
+            </div>
+            <p>上传敏感文件，查看现有映射词典，并运行预检查以识别未映射或敏感实体。</p>
+          </article>
+          <article class="feature-card feature-card--text-first">
+            <p>手动补充或修改缺失的映射与别名规则，随后执行脱敏处理并生成保存最终文件。</p>
+            <div class="feature-card__art feature-card__art--wide">
+              <img src="https://framerusercontent.com/images/uYDosk8iuIXRFYCitWCrTkyNQ.png?width=1111&height=892" alt="脱敏规则编辑界面">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>数据接入与知识库构建</h3>
+          <p>完成脱敏后，对多源数据进行统一处理与接入：</p>
+        </div>
+        <div class="wide-figure wide-figure--cover">
+          <img src="https://framerusercontent.com/images/r6BTeZqU3zojw2vysKbmV9vH9Q.png?width=1600&height=980" alt="数据接入与知识库构建">
+        </div>
+      </section>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>LLM + Agent设计</h3>
+          <p>系统将“理解与生成”和“流程控制”进行拆分：</p>
+        </div>
+        <div class="split-grid">
+          <article class="logic-card">
+            <h4>LLM层</h4>
+            <ul>
+              <li>负责自然语言理解与内容生成</li>
+              <li>进行财务信息整合与推理输出</li>
+            </ul>
+            <div class="logic-card__icon">
+              <img src="https://framerusercontent.com/images/VIgB0MZPh6xVI3nVhUpA3CoC8.png?width=250&height=250" alt="LLM层图示">
+            </div>
+          </article>
+          <article class="logic-card">
+            <h4>Agent层</h4>
+            <ul>
+              <li>负责任务拆解与流程控制</li>
+              <li>决定是否检索、如何组织信息、如何输出结构</li>
+              <li>提升系统的稳定性与可控性</li>
+            </ul>
+            <div class="logic-card__icon">
+              <img src="https://framerusercontent.com/images/ykgnXpQs6uKqCS5Gj2Ur2bcZZW8.png?width=251&height=250" alt="Agent层图示">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>Dify实现方式</h3>
+        </div>
+        <div class="wide-figure wide-figure--thin">
+          <img src="https://framerusercontent.com/images/fQs4Y1PPtkhUo9bULYc8GSgXWrQ.png?width=1552&height=364" alt="Dify实现方式">
+        </div>
+        <ul class="list-copy">
+          <li>知识库节点构建</li>
+          <li>LLM API接入</li>
+          <li>Agent流程节点设计</li>
+          <li>多数据源输入连接</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="section-stack">
+      <div class="section-title section-title--right">
+        <h2>测试与迭代</h2>
+      </div>
+
+      <section class="surface">
+        <div class="section-subtitle">
+          <h3>测试范围</h3>
+        </div>
+        <div class="wide-figure wide-figure--contain">
+          <img src="https://framerusercontent.com/images/s1Be9Vnh2hEKu7sf0sITmdsAKI.png?width=1532&height=797" alt="测试范围">
+        </div>
+      </section>
+
+      <section class="surface surface--compact">
+        <div class="section-subtitle">
+          <h3>初步发现</h3>
+        </div>
+        <ul class="list-copy list-copy--centered">
+          <li>复杂查询的检索结果稳定性仍有波动</li>
+          <li>LLM输出对表达方式较为敏感</li>
+          <li>多步骤财务问题需要更强结构化拆解能力</li>
+          <li>Agent流程控制仍需进一步优化</li>
+        </ul>
+      </section>
+
+      <div class="section-title section-title--right">
+        <h2>迭代方向</h2>
+      </div>
+      <section class="surface surface--compact">
+        <div class="wide-figure wide-figure--cover">
+          <img src="https://framerusercontent.com/images/T7TXu52vu6Tm9yQTcOPwvGZlFo.png?width=1600&height=980" alt="迭代方向">
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>Connect With Me!</p>
+      <div class="site-footer__links">
+        <a class="footer-icon" href="mailto:hello@example.com" aria-label="Email">
+          <img src="https://images.icon-icons.com/2642/PNG/512/google_mail_gmail_logo_icon_159346.png" alt="Email">
+        </a>
+        <a class="footer-icon" href="https://www.linkedin.com/in/hsinyi-hu735" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <img src="https://framerusercontent.com/images/EWYC3F26NDpSsmEOD0OmJeObA8.png?width=980&height=980" alt="LinkedIn">
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
